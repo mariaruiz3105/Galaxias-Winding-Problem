@@ -2,7 +2,7 @@
 
 C++ and Python simulation of a 4,000-star Milky Way disk using the Velocity Verlet integrator in dimensionless rescaled units. The project contrasts differential rotation (the winding problem) against Lin–Shu density-wave theory, and evaluates how refining the central gravitational potential affects both spiral stability and the Solar orbital period.
 
-> **Note:** The full technical report (in Spanish) is included in the repository.
+> **Note:** The full technical report (`Informe Galaxias espirales.pdf`) is written in Spanish.
 
 ## Key Features & Results
 - **Numerical Integration (C++):** Integrates stellar trajectories ($N = 4000$, 2,000 stars per arm) with Velocity Verlet in dimensionless units rescaled to the Solar galactocentric distance ($c = 8\text{ kpc}$) and central mass.
