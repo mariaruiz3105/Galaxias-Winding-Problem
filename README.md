@@ -7,8 +7,9 @@ C++ and Python simulation of a 4,000-star Milky Way disk using the Velocity Verl
 ## Key Features & Results
 - **Numerical Integration (C++):** Integrates stellar trajectories ($N = 4000$, 2,000 stars per arm) with Velocity Verlet in dimensionless units rescaled to the Solar galactocentric distance ($c = 8\text{ kpc}$) and central mass.
 - **Differential Rotation vs. Density Waves:** Contrasts circular-orbit differential rotation initialized on a logarithmic spiral (`Winding/`) against tilted elliptical orbits ($\delta = ka$) that sustain quasi-stationary spiral arms via Lin–Shu density waves (`Linshu/`).
-- **Central Potential Refinement:** Comparing a Sagittarius A*-only potential ($4.15 \times 10^6\,M_\odot$, yielding an unrealistic Solar period of $32{,}896.6\text{ Myr}$) against the total central Milky Way mass ($10^{11}\,M_\odot$, in `Winding 2/` and `Linshu2/`) recovers a realistic Solar orbital period of $211.9\text{ Myr}$ (vs. $225\text{--}250\text{ Myr}$ observed) and reproduces rapid winding over $13.8\text{ Gyr}$.
-- **Energy Conservation & Diagnostics:** Monitors rescaled specific mechanical energy $(E/m)' = \frac{1}{2}v'^2 - \frac{1}{r'}$ over time, confirming bounded energy conservation and analyzing time-step sensitivity at higher central masses.
+- **Central Mass Comparison:** Using only Sagittarius A* ($4.15 \times 10^6\,M_\odot$) gives an unrealistic Solar orbital period (~33 Gyr). Replacing it with the total central Milky Way mass ($10^{11}\,M_\odot$, in `Winding2/` and `Linshu2/`) recovers a realistic period of $211.9\text{ Myr}$ (close to the observed $225\text{--}250\text{ Myr}$) and clearly shows the winding problem over $13.8\text{ Gyr}$.
+- **Energy Conservation:** Tracks the rescaled energy per unit mass over time, verifying that it stays conserved throughout the simulations with only small numerical fluctuations from the fixed time step.
+
 
 ## Selected Results
 
